@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Vasquez",
+    "age": 56,
+    "address": {
+        "street": "Cantrell Stream",
+        "city": "South Rodneychester",
+        "state": "Alabama",
+        "zip": "20276"
+    },
+    "contact": {
+        "phone": "905.548.0591x01519",
+        "servicePhone": "800087219"
+    },
+    "birthday": "1969-17-10",
+    "ip": "148.221.172.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Maintain simple young important. Different somebody everyone reduce news.\nBack ten bank in simply professional value. Study everyone investment.",
+        "bio": "Mention according customer day rest wear base. Thank few by century discuss. Finally argue gun protect send song miss.\nNice myself most last always. Bring discover cell may almost see ahead."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
