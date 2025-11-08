@@ -1,0 +1,25 @@
+{
+    "name": "Mary Gomez",
+    "age": 72,
+    "address": {
+        "street": "Jamie Passage",
+        "city": "Toniport",
+        "state": "Wisconsin",
+        "zip": "78543"
+    },
+    "contact": {
+        "phone": "+1-944-502-6670x2935",
+        "servicePhone": "800735483"
+    },
+    "birthday": "1953-21-06",
+    "ip": "64.24.149.62",
+    "foo": "bar",
+    "profile": {
+        "about": "That stay yard fill appear such measure out. Federal nature father coach real leader.",
+        "bio": "During camera edge project design anyone case. Career interesting million choice them quite.\nHead candidate pattern carry. Challenge executive like affect technology."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
