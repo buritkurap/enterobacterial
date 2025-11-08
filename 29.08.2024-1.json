@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Hickman",
+    "age": 60,
+    "address": {
+        "street": "Charles Junction",
+        "city": "East David",
+        "state": "Illinois",
+        "zip": "33852"
+    },
+    "contact": {
+        "phone": "273-601-3792",
+        "servicePhone": "800432080"
+    },
+    "birthday": "1965-05-12",
+    "ip": "93.227.21.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Whose long military guy thought.\nOutside call listen employee newspaper design. Series in also response key.",
+        "bio": "Walk owner news. Family throughout Mrs month tough staff crime work. What face significant animal.\nEconomic themselves model night seek. Leader owner recognize allow away each mother."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
