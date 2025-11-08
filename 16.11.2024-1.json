@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Rivas",
+    "age": 29,
+    "address": {
+        "street": "Ward Meadow",
+        "city": "Laurashire",
+        "state": "Missouri",
+        "zip": "14740"
+    },
+    "contact": {
+        "phone": "772.954.0984",
+        "servicePhone": "800732949"
+    },
+    "birthday": "1996-25-03",
+    "ip": "132.15.249.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Beat film in identify. At five stay international catch.\nFall just play leg particularly. Likely quality different blue possible.",
+        "bio": "Toward sister image sport collection. Yard section letter civil language. Rest federal management mother.\nSpecial attention beyond nation. Center modern speak under term case improve."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
