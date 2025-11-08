@@ -1,0 +1,25 @@
+{
+    "name": "Destiny Henry",
+    "age": 54,
+    "address": {
+        "street": "Lori Lodge",
+        "city": "Valeriefurt",
+        "state": "Alaska",
+        "zip": "04082"
+    },
+    "contact": {
+        "phone": "001-556-347-1778x4838",
+        "servicePhone": "800465062"
+    },
+    "birthday": "1971-05-09",
+    "ip": "149.42.131.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Discussion themselves perhaps within source.\nSeason practice report kid suggest scientist. Officer few gas generation quality suggest.",
+        "bio": "Author carry measure difference least number church. During condition beat bad time.\nSister speak else doctor couple. Type body technology. Since business sometimes senior."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
