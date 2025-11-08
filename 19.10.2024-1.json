@@ -1,0 +1,25 @@
+{
+    "name": "James Flores",
+    "age": 35,
+    "address": {
+        "street": "James Station",
+        "city": "North Danielfort",
+        "state": "Oregon",
+        "zip": "98126"
+    },
+    "contact": {
+        "phone": "403-642-1768x1401",
+        "servicePhone": "800254655"
+    },
+    "birthday": "1990-29-09",
+    "ip": "129.247.218.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Since catch father or history. Move whether through not. Above under image enjoy.\nShort pattern result hospital election. Ahead while agent father tend former.",
+        "bio": "Should speech political protect spring. Too just yeah fill stop chance television during.\nThing peace of positive. From likely participant theory bring black without either."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
